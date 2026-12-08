@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Gabriel Santos Pereira – estudante de Análise e Desenvolvimento de Sistemas, focado em automação e Inteligência Artificial.">
+    <title>Gabriel Santos | Portfólio</title>
+
+    <!-- Fontes (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones vetoriais (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Estilo próprio -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container cabecalho__conteudo">
+            <a href="#inicio" class="logo" aria-label="Voltar ao início">
+                <i class="fa-solid fa-code" aria-hidden="true"></i> Gabriel<span>.</span>
+            </a>
+
+            <!-- Menu mobile só com CSS (checkbox) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-botao" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== APRESENTAÇÃO (HERO) ========== -->
+        <section id="inicio" class="hero">
+            <div class="container hero__conteudo">
+                <div class="hero__texto">
+                    <p class="hero__saudacao">Olá, eu sou</p>
+                    <h1>Gabriel Santos Pereira</h1>
+                    <p class="hero__frase">Transformo tarefas repetitivas em <strong>processos automatizados</strong><span class="cursor" aria-hidden="true">|</span></p>
+                    <p class="hero__descricao">Estudante de Análise e Desenvolvimento de Sistemas no IFTM, apaixonado por dados, automação e Inteligência Artificial.</p>
+                    <div class="hero__botoes">
+                        <a href="#projetos" class="botao botao--primario">
+                            <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Ver projetos
+                        </a>
+                        <a href="#contato" class="botao botao--secundario">
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Fale comigo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__foto">
+                    <img src="img/foto-perfil.jpg" alt="Foto de Gabriel Santos Pereira, jovem de cabelo curto e barba, vestindo camisa bege" width="600" height="600">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SOBRE MIM ========== -->
+        <section id="sobre" class="secao">
+            <div class="container sobre">
+                <div class="sobre__texto">
+                    <h2 class="secao__titulo"><span>01.</span> Sobre mim</h2>
+                    <p>Tenho 23 anos e sou de Paracatu – MG. Minha história com a tecnologia começou na eletrônica: fiz o curso técnico no IFTM e, depois, o técnico em automação, onde construí uma impressora 3D como trabalho de conclusão.</p>
+                    <p>Hoje curso <strong>Análise e Desenvolvimento de Sistemas</strong> no IFTM – Campus Paracatu e trabalho com gestão da informação, cuidando de documentos, fluxos e indicadores no Microsoft 365.</p>
+                    <p>No dia a dia, meu hobby virou parte do trabalho: crio <strong>automações de serviço com o apoio de ferramentas de IA</strong>, reduzindo tarefas manuais e ganhando tempo para o que realmente importa.</p>
+                    <p><strong>Objetivo:</strong> conquistar um estágio na área de Tecnologia e Inteligência Artificial e seguir evoluindo como desenvolvedor.</p>
+                </div>
+
+                <ol class="linha-tempo" aria-label="Trajetória acadêmica e profissional">
+                    <li>
+                        <span class="linha-tempo__ano">2024 – atual</span>
+                        <h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Análise e Desenvolvimento de Sistemas</h3>
+                        <p>IFTM – Campus Paracatu</p>
+                    </li>
+                    <li>
+                        <span class="linha-tempo__ano">2025 – 2026</span>
+                        <h3><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Estágio e Gestão da Informação</h3>
+                        <p>Kinross / Diefra – dashboards, automações e gestão documental</p>
+                    </li>
+                    <li>
+                        <span class="linha-tempo__ano">2022 – 2023</span>
+                        <h3><i class="fa-solid fa-gears" aria-hidden="true"></i> Técnico em Automação</h3>
+                        <p>UNITEC – TCC: Impressora 3D</p>
+                    </li>
+                    <li>
+                        <span class="linha-tempo__ano">2018 – 2021</span>
+                        <h3><i class="fa-solid fa-microchip" aria-hidden="true"></i> Técnico em Eletrônica</h3>
+                        <p>IFTM – TCC: Semáforo de nível</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ========== HABILIDADES ========== -->
+        <section id="habilidades" class="secao secao--destaque">
+            <div class="container">
+                <h2 class="secao__titulo"><span>02.</span> Habilidades</h2>
+
+                <div class="habilidades">
+                    <article class="habilidade">
+                        <i class="fa-brands fa-html5" aria-hidden="true"></i>
+                        <h3>HTML5</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+                        <h3>CSS3</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-brands fa-java" aria-hidden="true"></i>
+                        <h3>Java</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-solid fa-code" aria-hidden="true"></i>
+                        <h3>C / C++</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-solid fa-chart-column" aria-hidden="true"></i>
+                        <h3>Power BI</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-solid fa-table" aria-hidden="true"></i>
+                        <h3>Excel</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-brands fa-microsoft" aria-hidden="true"></i>
+                        <h3>Microsoft 365</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                        <h3>Automação com IA</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <h3>Git e GitHub</h3>
+                    </article>
+                    <article class="habilidade">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        <h3>Eletrônica</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJETOS ========== -->
+        <section id="projetos" class="secao">
+            <div class="container">
+                <h2 class="secao__titulo"><span>03.</span> Projetos</h2>
+
+                <div class="projetos">
+                    <article class="projeto">
+                        <img src="img/projeto-cervejaria.jpg" alt="Captura de tela da landing page da cervejaria Lúpulo & Malte, com banner marrom, copo de cerveja e cards de quatro cervejas" width="940" height="840">
+                        <div class="projeto__conteudo">
+                            <h3>Lúpulo &amp; Malte</h3>
+                            <p>Landing page de uma cervejaria artesanal fictícia, criada a partir de um wireframe na disciplina de Web Design.</p>
+                            <ul class="projeto__tags" aria-label="Tecnologias utilizadas">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>Flexbox</li>
+                                <li>Grid</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="projeto">
+                        <img src="img/projeto-dashboard.jpg" alt="Captura de tela de um painel de indicadores com cartões de números, gráfico de barras, gráfico de rosca e linha de tendência" width="1600" height="1000">
+                        <div class="projeto__conteudo">
+                            <h3>Painel de Indicadores</h3>
+                            <p>Dashboard conceitual para acompanhar a emissão, os prazos e as revisões de documentos de um setor.</p>
+                            <ul class="projeto__tags" aria-label="Tecnologias utilizadas">
+                                <li>Power BI</li>
+                                <li>Excel</li>
+                                <li>Análise de dados</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="projeto">
+                        <img src="img/projeto-automacao.jpg" alt="Diagrama de fluxo em cinco etapas: e-mail recebido, IA lê o documento, classificação, aprovação e envio automático" width="1600" height="1000">
+                        <div class="projeto__conteudo">
+                            <h3>Automação de Arquivamento com IA</h3>
+                            <p>Fluxo conceitual em que a IA lê documentos recebidos por e-mail, classifica, pede aprovação e envia automaticamente.</p>
+                            <ul class="projeto__tags" aria-label="Tecnologias utilizadas">
+                                <li>Microsoft 365</li>
+                                <li>SharePoint</li>
+                                <li>IA</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTATO ========== -->
+        <section id="contato" class="secao secao--destaque">
+            <div class="container contato">
+                <div class="contato__info">
+                    <h2 class="secao__titulo"><span>04.</span> Contato</h2>
+                    <p>Quer conversar sobre um projeto, uma vaga de estágio ou trocar ideias sobre automação? Me chame em qualquer um dos canais abaixo.</p>
+
+                    <ul class="redes">
+                        <!-- Redes sociais -->
+                        <li><a href="https://github.com/Gabrielsp0" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/gabriel-santos-03b686253/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                        <li><a href="https://www.instagram.com/gabriel.sp__/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                        <li><a href="mailto:gabrielbiel06@hotmail.com" aria-label="Enviar e-mail"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+
+                <form class="formulario" action="mailto:gabrielbiel06@hotmail.com" method="post" enctype="text/plain">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+                    <button type="submit" class="botao botao--primario">
+                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enviar mensagem
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container rodape__conteudo">
+            <p>&copy; 2026 Gabriel Santos Pereira. Feito com HTML5 e CSS3.</p>
+            <a href="#inicio" class="rodape__topo" aria-label="Voltar ao topo">
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
